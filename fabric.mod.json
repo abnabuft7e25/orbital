@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "orbitalremote",
+  "version": "${version}",
+  "name": "Orbital Remote",
+  "description": "A remote that calls down an orbital laser strike.",
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.example.orbitalremote.OrbitalRemoteMod"],
+    "client": ["com.example.orbitalremote.client.OrbitalRemoteClient"]
+  },
+  "mixins": ["orbitalremote.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
